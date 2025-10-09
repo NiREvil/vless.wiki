@@ -18,12 +18,12 @@ The workflows are intentionally commented out (disabled) to prevent overwriting 
 ## Working Endpoints (manually applied):  
 • **IPv4 range:** 
 ```ruby
-162.159.192.1 — 162.159.192.20
+162.159.195.1 — 162.159.195.10
 ```
 
 • **IPv4 range:**
 ```ruby
-162.159.195.1 — 162.159.195.10
+162.159.192.5 — 162.159.192.20
 ```
 
 • **IPv6 range:**
